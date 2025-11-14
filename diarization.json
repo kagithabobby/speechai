@@ -1,0 +1,219 @@
+[
+    {
+        "speaker": "Target",
+        "start": 0,
+        "end": 5,
+        "text": "1.5% 1.5% 1.5% 1.5% 1.5% 1.5% 1.5%",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 5,
+        "end": 10,
+        "text": "everyone welcome back to on purpose",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 10,
+        "end": 15,
+        "text": "the number one health and wellness podcast in the world. Thanks to each and everyone.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 15,
+        "end": 20,
+        "text": "of you who come back every week to listen, learn and grow. Now this...",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 20,
+        "end": 25,
+        "text": "is an incredible statistic that I'm showing for the first time. Thanks to you, we are...",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 25,
+        "end": 30,
+        "text": "now creating 500 million views every month.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 30,
+        "end": 35,
+        "text": "every month and I'm so grateful that you're part of this community.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 35,
+        "end": 40,
+        "text": "Today I get to welcome back a guest who's been a big part of making that possible for me.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 40,
+        "end": 45,
+        "text": "I'm grateful to him, I'm indebted to him, because he believed in the mission of on purpose.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 45,
+        "end": 50,
+        "text": "even before many people did or any people did before this",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 50,
+        "end": 55,
+        "text": "God was even out as the second person. I'm so excited.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 55,
+        "end": 60,
+        "text": "my friend, the incredible human, Novak Jokowit. Novak.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 60,
+        "end": 65,
+        "text": "You are. I mean, you know what? I'm so grateful to have you back in my heart.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 65,
+        "end": 70,
+        "text": "so full because you were one of those rare people.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 70,
+        "end": 75,
+        "text": "At Scene One of my first ever videos, we'd reached out, we'd connected.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 75,
+        "end": 80,
+        "text": "were talking a lot at the time, you were going to a really fascinating place in your career.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 80,
+        "end": 85,
+        "text": "Yeah, you are recovering from an injury, right? It was a different mindset. You were",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 85,
+        "end": 90,
+        "text": "just on the cusp of becoming the greatest of all time. And you took a ch...",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 90,
+        "end": 95,
+        "text": "on me in so many ways and I'm eternally indebted and grateful.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 95,
+        "end": 100,
+        "text": "for that. So thank you for coming on then and coming back now. Great. Thank you. It's",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 100,
+        "end": 105,
+        "text": "great pleasure to see you again and to be able to talk to you. Thank you for kind words.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 105,
+        "end": 110,
+        "text": "introduction as well, reflecting on our first conversation in 2019.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 110,
+        "end": 115,
+        "text": "I don't think I took a chance because we talked about it just before we started.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 115,
+        "end": 120,
+        "text": "Officially recording, you know, when you are connected with yourself and with your emotions.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 120,
+        "end": 125,
+        "text": "and when you feel someone deeply and look in someone's eyes and you understand.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 125,
+        "end": 130,
+        "text": "instantly with your instinct, with your intuition or the this person thinks good or think",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 130,
+        "end": 135,
+        "text": "bad or has the right intention, has the heart of the right place. So I could see that.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 135,
+        "end": 140,
+        "text": "from the first moment with you. And that's where I felt the connection. And even though we have...",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 140,
+        "end": 145,
+        "text": "haven't seen each other for a few years. You know, I'm just so glad that we're able to connect now.",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Speaker_B",
+        "start": 145,
+        "end": 150,
+        "text": "you led me through the list of all the guests that you had in the last almost 300",
+        "confidence": 0.9
+    },
+    {
+        "speaker": "Target",
+        "start": 150,
+        "end": 153.8346875,
+        "text": "episodes in the last five years.",
+        "confidence": 0.9
+    }
+]

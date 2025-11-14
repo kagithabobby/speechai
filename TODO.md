@@ -1,0 +1,4 @@
+- [x] Install dependencies (pyannote.audio, speechbrain, openai-whisper, librosa, soundfile, torch)
+- [x] Create main.py with diarization, speaker identification, ASR, and output generation logic
+- [x] Run main.py to generate target_speaker.wav and diarization.json
+- [x] Verify outputs
